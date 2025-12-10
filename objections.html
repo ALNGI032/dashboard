@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Client Objections – Multi-Manager Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="objections">
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <div class="brand">
+        <div class="brand-title">Nedgroup Investments</div>
+        <div class="brand-subtitle">Multi-Manager Dashboard</div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="performance.html" class="nav-link">Performance</a>
+        <a href="trading.html" class="nav-link">Trading Activity</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="objections.html" class="nav-link active">Client Objections</a>
+        <a href="question-corner.html" class="nav-link">Question Corner</a>
+        <a href="glossary.html" class="nav-link">Glossary</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <main>
+      <header class="page-header">
+        <h1 class="page-title">Client Objection Helper</h1>
+        <p class="page-subtitle">
+          Common questions from private bankers and how to address them.
+        </p>
+      </header>
+
+      <section class="card">
+        <div class="objection-header-row">
+          <button id="objection-prev" class="nav-link" style="padding:4px 10px;">◀</button>
+          <div class="objection-counter" id="objection-counter">1 / 1</div>
+          <button id="objection-next" class="nav-link" style="padding:4px 10px;">▶</button>
+        </div>
+
+        <div class="objection-question" id="objection-question">
+          Loading...
+        </div>
+
+        <div class="objection-columns">
+          <div class="card" style="background-color:#041e20;">
+            <div class="pill-heading">Team Insight</div>
+            <div class="objection-text" id="objection-team">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+
+          <div class="card" style="background-color:#041e20;">
+            <div class="pill-heading">Client Language</div>
+            <div class="objection-text" id="objection-client">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Nedgroup Investments · Internal use only · Not for client distribution
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+/* Base */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #021b1c;
+  color: #f5f5f5;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Layout */
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 72px 24px 32px;
+}
+
+main {
+  flex: 1;
+}
+
+/* Top bar / nav */
+
+.top-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background-color: #1A5356;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.top-nav-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.brand-subtitle {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12px;
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: #e5f7f4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-link:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.nav-link.active {
+  background-color: #00B389;
+  color: #021b1c;
+  border-color: #00B389;
+}
+
+/* Page title */
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.page-subtitle {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Cards */
+
+.card-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background-color: #062426;
+  border-radius: 16px;
+  padding: 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.card-header {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-subtitle {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+/* Home layout */
+
+.home-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.2fr);
+  gap: 16px;
+}
+
+.home-main-column {
+  display: grid;
+  gap: 16px;
+}
+
+.home-row {
+  display: grid;
+  gap: 16px;
+}
+
+/* Performance tiles */
+
+.top-performance-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.performance-tile {
+  background-color: #041e20;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 11px;
+}
+
+.performance-tile-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.performance-tile-value {
+  color: #00B389;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.performance-tile-desc {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* Lists & bullets */
+
+ul {
+  padding-left: 18px;
+  margin: 6px 0 0;
+}
+
+li {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+/* Highlighted trades */
+
+.highlighted-trades-list li {
+  font-size: 13px;
+}
+
+/* Trading activity list */
+
+.trade-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.trade-meta {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.trade-side {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.trade-side.buy {
+  background-color: rgba(0, 179, 137, 0.15);
+  color: #00B389;
+}
+
+.trade-side.sell {
+  background-color: rgba(255, 95, 95, 0.15);
+  color: #ff8f8f;
+}
+
+.trade-date {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* Team grid */
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.team-card {
+  text-align: center;
+  padding: 18px 14px;
+}
+
+.team-photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.team-name {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.team-role {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Media cards */
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.media-meta-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  opacity: 0.8;
+  margin-bottom: 6px;
+}
+
+.media-type {
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-size: 10px;
+}
+
+/* Objection helper */
+
+.objection-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.objection-counter {
+  opacity: 0.7;
+}
+
+.objection-question {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.objection-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.pill-heading {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.objection-text {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Question Corner */
+
+.qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.qa-item-date {
+  font-size: 11px;
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.qa-item-question {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.qa-item-answer {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Glossary */
+
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.glossary-term {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.glossary-definition {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Footer */
+
+.footer {
+  font-size: 10px;
+  opacity: 0.6;
+  text-align: center;
+  padding: 10px 0 16px;
+}
+
+/* Responsive tweaks */
+
+@media (max-width: 960px) {
+  .home-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .media-grid,
+  .glossary-grid,
+  .team-grid,
+  .objection-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .top-nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-top: 6px;
+  }
+}

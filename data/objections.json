@@ -1,0 +1,20 @@
+{
+    "items": [
+      {
+        "question": "Why not just invest in the S&P 500?",
+        "teamInsight": "The S&P 500 has shown strong historical performance but is heavily concentrated in US large-cap growth. Our multi-manager approach spreads risk across regions, styles and asset classes, and includes active risk management rather than relying on a single market cap-weighted index.",
+        "clientLanguage": "The S&P 500 is an important building block, but it’s one market and one style. We prefer to diversify across different regions and managers so your clients are not overly dependent on the fortunes of a single index or sector."
+      },
+      {
+        "question": "Why use a multi-manager model at all?",
+        "teamInsight": "No single manager is best in every environment. By combining boutique specialists with different styles – quality, value, growth, income – we can smooth the return journey and reduce reliance on one decision-maker. Manager selection, risk oversight and portfolio construction are central to the value we add.",
+        "clientLanguage": "Instead of backing one ‘star’ manager, we blend several specialists with different approaches. That helps your clients stay invested through different markets, rather than being tied to one style that may fall out of favour."
+      },
+      {
+        "question": "Why pay active fees when I could buy a cheap index fund?",
+        "teamInsight": "Index funds are useful building blocks but they hard-wire market biases, such as concentration in the largest stocks. Our role is to decide where active management is worth paying for, where low-cost beta is sufficient, and how to blend the two within risk limits.",
+        "clientLanguage": "We use passive where it makes sense, but also give your clients access to high-conviction active managers where we believe they can add value after fees. The blend aims to keep overall costs sensible while not leaving everything on autopilot."
+      }
+    ]
+  }
+  

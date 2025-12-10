@@ -1,0 +1,40 @@
+{
+    "trades": [
+      {
+        "fund": "European Equity Boutique Fund",
+        "side": "BUY",
+        "assetClass": "Equity",
+        "rationale": "Valuation discount vs US equities widening; structural underweight corrected.",
+        "date": "Dec 2024"
+      },
+      {
+        "fund": "US Large Cap Tech Fund",
+        "side": "SELL",
+        "assetClass": "Equity",
+        "rationale": "Taking profits after strong run; rebalancing exposure toward value.",
+        "date": "Dec 2024"
+      },
+      {
+        "fund": "Global Infrastructure Fund",
+        "side": "BUY",
+        "assetClass": "Real Assets",
+        "rationale": "Defensive characteristics in uncertain rate environment; stable yield profile.",
+        "date": "Nov 2024"
+      },
+      {
+        "fund": "Emerging Market Bond Fund",
+        "side": "BUY",
+        "assetClass": "Fixed Income",
+        "rationale": "Attractive spreads; selective opportunities in hard-currency debt.",
+        "date": "Nov 2024"
+      },
+      {
+        "fund": "Asia Pacific Property Fund",
+        "side": "SELL",
+        "assetClass": "Real Assets",
+        "rationale": "Rental growth outlook weakening; reallocating capital to infrastructure.",
+        "date": "Oct 2024"
+      }
+    ]
+  }
+  

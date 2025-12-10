@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Performance – Multi-Manager Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="performance">
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <div class="brand">
+        <div class="brand-title">Nedgroup Investments</div>
+        <div class="brand-subtitle">Multi-Manager Dashboard</div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="performance.html" class="nav-link active">Performance</a>
+        <a href="trading.html" class="nav-link">Trading Activity</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="objections.html" class="nav-link">Client Objections</a>
+        <a href="question-corner.html" class="nav-link">Question Corner</a>
+        <a href="glossary.html" class="nav-link">Glossary</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <main>
+      <header class="page-header">
+        <h1 class="page-title">MultiFund Performance</h1>
+        <p class="page-subtitle">Headline performance across Growth, Balanced and Income.</p>
+      </header>
+
+      <div class="card-grid" style="margin-bottom:18px;">
+        <section class="card" id="perf-growth">
+          <div class="card-header">
+            Growth
+            <span class="headline-risk" style="font-size:11px; float:right;">High Risk</span>
+          </div>
+          <div class="headline-value" style="font-size:22px; color:#00B389; font-weight:600;">
+            +0.0%
+          </div>
+          <div style="font-size:11px; margin-top:8px;">
+            <div>Year to Date</div>
+            <div style="margin-top:4px;">
+              <span>1 Month: <span class="headline-1m">0.0%</span></span><br />
+              <span>3 Months: <span class="headline-3m">0.0%</span></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" id="perf-balanced">
+          <div class="card-header">
+            Balanced
+            <span class="headline-risk" style="font-size:11px; float:right;">Medium Risk</span>
+          </div>
+          <div class="headline-value" style="font-size:22px; color:#00B389; font-weight:600;">
+            +0.0%
+          </div>
+          <div style="font-size:11px; margin-top:8px;">
+            <div>Year to Date</div>
+            <div style="margin-top:4px;">
+              <span>1 Month: <span class="headline-1m">0.0%</span></span><br />
+              <span>3 Months: <span class="headline-3m">0.0%</span></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" id="perf-income">
+          <div class="card-header">
+            Income
+            <span class="headline-risk" style="font-size:11px; float:right;">Low Risk</span>
+          </div>
+          <div class="headline-value" style="font-size:22px; color:#00B389; font-weight:600;">
+            +0.0%
+          </div>
+          <div style="font-size:11px; margin-top:8px;">
+            <div>Year to Date</div>
+            <div style="margin-top:4px;">
+              <span>1 Month: <span class="headline-1m">0.0%</span></span><br />
+              <span>3 Months: <span class="headline-3m">0.0%</span></span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <header class="page-header">
+        <h2 class="page-title">Underlying Fund Performance</h2>
+      </header>
+
+      <div id="underlying-performance" class="card-grid">
+        <!-- Filled by JS from performance.json -->
+      </div>
+    </main>
+
+    <footer class="footer">
+      Nedgroup Investments · Internal use only · Not for client distribution
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

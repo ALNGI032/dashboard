@@ -1,0 +1,55 @@
+{
+    "multiFund": {
+      "growth": {
+        "ytd": "+8.4%",
+        "oneMonth": "+2.1%",
+        "threeMonth": "+5.3%",
+        "riskLabel": "High Risk"
+      },
+      "balanced": {
+        "ytd": "+6.2%",
+        "oneMonth": "+1.6%",
+        "threeMonth": "+4.1%",
+        "riskLabel": "Medium Risk"
+      },
+      "income": {
+        "ytd": "+4.8%",
+        "oneMonth": "+1.2%",
+        "threeMonth": "+3.4%",
+        "riskLabel": "Low Risk"
+      }
+    },
+    "underlying": [
+      {
+        "assetClass": "Equities",
+        "funds": [
+          { "name": "Global Equity Fund A", "ytd": "+12.3%" },
+          { "name": "Emerging Markets Equity", "ytd": "+9.7%" },
+          { "name": "European Equity Fund", "ytd": "+7.8%" }
+        ]
+      },
+      {
+        "assetClass": "Fixed Income",
+        "funds": [
+          { "name": "Global Bond Fund", "ytd": "+5.2%" },
+          { "name": "Corporate Bond Fund", "ytd": "+4.8%" },
+          { "name": "Emerging Market Debt", "ytd": "+6.1%" }
+        ]
+      },
+      {
+        "assetClass": "Real Assets",
+        "funds": [
+          { "name": "Global Property Fund", "ytd": "+3.9%" },
+          { "name": "Infrastructure Fund", "ytd": "+5.6%" }
+        ]
+      },
+      {
+        "assetClass": "Alternatives",
+        "funds": [
+          { "name": "Multi-Strategy Fund", "ytd": "+4.2%" },
+          { "name": "Commodities Fund", "ytd": "+2.4%" }
+        ]
+      }
+    ]
+  }
+  

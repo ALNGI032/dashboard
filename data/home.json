@@ -1,0 +1,42 @@
+{
+    "mainStory": {
+      "title": "This Month's Main Asset Story",
+      "body": "Global equities showing resilience despite interest rate concerns. Emerging market bonds presenting attractive spreads as risk premia reprice. Our multi-manager approach positioned to capture regional divergence within central bank policy trajectories."
+    },
+    "topLevelPerformance": [
+      {
+        "name": "Growth Fund",
+        "ytd": "+8.4% YTD",
+        "description": "Higher beta exposure, tilted to global equities and thematic strategies."
+      },
+      {
+        "name": "Balanced Fund",
+        "ytd": "+6.2% YTD",
+        "description": "Diversified risk profile across equities, fixed income and real assets."
+      },
+      {
+        "name": "Income Fund",
+        "ytd": "+4.8% YTD",
+        "description": "Focused on stable income and downside-conscious positioning."
+      }
+    ],
+    "highlightedTrades": [
+      "Added selective exposure to European equities (+3%).",
+      "Trimmed US tech allocation (-2%) after strong run.",
+      "Increased infrastructure alternatives (+1.5%)."
+    ],
+    "topQA": {
+      "question": "\"Why multi-manager vs single manager?\"",
+      "answer": "Diversification of style, risk mitigation, and access to specialist expertise across asset classes. We focus on blending complementary managers rather than backing a single view."
+    },
+    "morningUpdate": {
+      "title": "Morning Market Update",
+      "bullets": [
+        "Asian markets opened higher on positive manufacturing data from China.",
+        "European bond yields stabilising as ECB signals cautious approach to further hikes.",
+        "Commodities mixed, with gold holding near recent highs."
+      ],
+      "footnote": "Updated daily by 8:00 AM."
+    }
+  }
+  

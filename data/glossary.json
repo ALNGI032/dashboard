@@ -1,0 +1,37 @@
+{
+    "terms": [
+      {
+        "term": "Multi-Manager",
+        "definition": "An investment approach where client funds are allocated across multiple specialist managers, each with a distinct style or mandate, to diversify risk and return drivers."
+      },
+      {
+        "term": "Boutique Manager",
+        "definition": "Smaller, specialist investment firm often with concentrated conviction in a specific strategy and strong alignment of interest between investors and principals."
+      },
+      {
+        "term": "Drawdown",
+        "definition": "The peak-to-trough decline in portfolio value over a specific period. Key measure of downside risk."
+      },
+      {
+        "term": "Sharpe Ratio",
+        "definition": "Risk-adjusted return measure that shows how much excess return is earned per unit of volatility."
+      },
+      {
+        "term": "Strategic Asset Allocation (SAA)",
+        "definition": "Long-term target mix of assets (equities, bonds, alternatives) based on client objectives and risk tolerance."
+      },
+      {
+        "term": "Tactical Asset Allocation (TAA)",
+        "definition": "Short- to medium-term deviations from SAA to reflect near-term market views or opportunities."
+      },
+      {
+        "term": "Alternative Investments",
+        "definition": "Assets beyond traditional stocks and bonds, including hedge funds, private equity, infrastructure and commodities."
+      },
+      {
+        "term": "Real Assets",
+        "definition": "Physical or tangible assets with intrinsic value, including real estate and infrastructure, often providing inflation protection."
+      }
+    ]
+  }
+  

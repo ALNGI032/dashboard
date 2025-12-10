@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Nedgroup Investments – Multi-Manager Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <div class="brand">
+        <div class="brand-title">Nedgroup Investments</div>
+        <div class="brand-subtitle">Multi-Manager Dashboard</div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="performance.html" class="nav-link">Performance</a>
+        <a href="trading.html" class="nav-link">Trading Activity</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="media.html" class="nav-link">Media</a>
+        <a href="objections.html" class="nav-link">Client Objections</a>
+        <a href="question-corner.html" class="nav-link">Question Corner</a>
+        <a href="glossary.html" class="nav-link">Glossary</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <main>
+      <div class="home-layout">
+        <div class="home-main-column">
+          <section class="card">
+            <div class="card-header" id="home-main-story-title">
+              This Month's Main Asset Story
+            </div>
+            <p id="home-main-story-body" style="font-size:13px; line-height:1.5;">
+              Loading...
+            </p>
+          </section>
+
+          <section class="card">
+            <div class="card-header">Top-Level Performance</div>
+            <div id="home-top-performance-row" class="top-performance-row">
+              <!-- Filled by JS -->
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">Highlighted Trades</div>
+            <ul id="home-highlighted-trades" class="highlighted-trades-list">
+              <!-- Filled by JS -->
+            </ul>
+          </section>
+
+          <section class="card">
+            <div class="card-header">Top Q&A This Month</div>
+            <div id="home-top-qa-question"
+                 style="font-size:13px; font-weight:600; margin-bottom:4px;">
+              Loading...
+            </div>
+            <div id="home-top-qa-answer" style="font-size:13px; opacity:0.9;">
+              <!-- Filled by JS -->
+            </div>
+          </section>
+        </div>
+
+        <aside class="card">
+          <div class="card-header" id="home-morning-title">
+            Morning Market Update
+          </div>
+          <ul id="home-morning-list">
+            <!-- Filled by JS -->
+          </ul>
+          <div id="home-morning-footnote"
+               style="margin-top:10px; font-size:11px; opacity:0.7;">
+            <!-- e.g. "Updated daily by 8:00 AM." -->
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Nedgroup Investments · Internal use only · Not for client distribution
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
